@@ -1,0 +1,156 @@
+/* Refuge Halo. Apply .rh to a container. All components are opt-in. */
+.rh, .rh [data-theme=standard] {
+  --rh-ink: #0c2626;
+  --rh-paper: #f6f2e6;
+  --rh-gold: #ffdc87;
+  --rh-pine: #185c50;
+  --rh-link: #21645b;
+  --rh-on-accent: #fff;
+  --rh-focus: #ea8350;
+  --rh-ring: #a44723;
+  --rh-rule: #14363340;
+  --rh-muted: #51645f;
+  --rh-tile: #fffef8;
+  --rh-tile-edge: transparent;
+  --rh-tile-hover: #e9eddf;
+  --rh-row-hover: #1436330b;
+  --rh-tile-selected: #edf4eb;
+  --rh-soft: #e0eadf;
+  --rh-soft-hover: #cfe1d7;
+  --rh-soft-text: #13594d;
+  --rh-well: #ebeada;
+  --rh-well-button: #e7e6dc;
+  --rh-well-button-hover: #dad9cc;
+  --rh-disabled: #e7e6dc;
+  --rh-disabled-text: #55635e;
+  --rh-line: #d4d4c5;
+  --rh-line-strong: #b9c3b7;
+  --rh-edge-color: #637970;
+  --rh-danger: #8b3027;
+  --rh-danger-soft: #f6dfd6;
+  --rh-danger-text: #70291e;
+  --rh-warning-soft: #f7ecd3;
+  --rh-warning-text: #69410b;
+  --rh-success-soft: #e1ebdb;
+  --rh-gold-soft: #fff3cd;
+  --rh-ink-raised: #17403c;
+  --rh-line-on-ink: #ffffff35;
+  --rh-track-on-ink: #ffffff14;
+  --rh-muted-on-ink: #bfd3cc;
+  --rh-scrim: #061c1bcc;
+  --rh-on-skill: #fff;
+  --rh-on-skill-pale: #0c2626;
+  --rh-martial: #d69c18;
+  --rh-weapon: #446fd1;
+  --rh-stealth: #855ebb;
+  --rh-scholar: #32a068;
+  --rh-species: #b2aa39;
+  --rh-trade: #cb5550;
+  --rh-martial-bright: #fac765;
+  --rh-weapon-bright: #8db3fc;
+  --rh-stealth-bright: #bd9fe6;
+  --rh-scholar-bright: #79d6a0;
+  --rh-species-bright: #e1da88;
+  --rh-trade-bright: #ed9286;
+  --rh-field: #fffdf6;
+  --rh-tile-skill: #fffef9;
+  --rh-tile-filter: #fffdf7;
+  --rh-soft-slot: #e1ebdb;
+  --rh-soft-slot-hover: #d3e2d2;
+  --rh-soft-add: #e2eee7;
+  --rh-soft-native: #e2e8dd;
+  --rh-soft-toggle: #dbe5db;
+  --rh-soft-checked: #d9e7dc;
+  --rh-info-soft: #deebe8;
+  --rh-error-soft: #f8e9e2;
+  --rh-error-text: #77291f;
+  --rh-warning-button: #f5e5bc;
+  --rh-warning-button-text: #704a0c;
+  --rh-well-sort: #eae8da;
+  --rh-scroll-track: #d9ded2;
+  --rh-muted-tab: #405a54;
+  --rh-muted-reason: #495c56;
+  --rh-muted-slot: #35564b;
+  --rh-muted-status: #4e5a55;
+  --rh-skill-name: #123835;
+  --rh-skill-underline: #7a9688;
+  --rh-edge-field: #7d8e81;
+  --rh-edge-search: #93a097;
+  --rh-edge-tab: #82aa98;
+  --rh-switch-off: #6d7d76;
+  --rh-slot-new: #8a6414;
+  --rh-ring-record: #a74c22;
+  --rh-ring-choice: #c57033;
+  --rh-ink-nav: #123b38;
+  --rh-ink-tip: #123834;
+  --rh-line-on-ink-soft: #ffffff27;
+  --rh-line-on-ink-nav: #ffffff30;
+  --rh-line-on-ink-strong: #ffffff38;
+  --rh-line-dock: #7c998d;
+  --rh-scrim-photo: #061c1be6;
+  --rh-text-danger: #dc3545;
+  --rh-validity-bg: #f1b0b7;
+}
+.rh {
+  --rh-display: Georgia, 'Times New Roman', serif;
+  --rh-body: Arial, sans-serif;
+  --rh-edge: max(5vw, (100vw - 1400px)/2);
+  background: var(--rh-ink);
+  color: var(--rh-paper);
+  font: 16px/1.5 var(--rh-body);
+}
+.rh .rh-terrain { display: flow-root; background: url(terrain.svg) center bottom / 100% 55% no-repeat; }
+.rh .rh-paper { color: var(--rh-ink); background: var(--rh-paper); }
+.rh .rh-heading {
+  margin: 0;
+  font: normal clamp(2.5rem, 5vw, 5rem)/1 var(--rh-display);
+  letter-spacing: -.055em;
+  overflow-wrap: anywhere;
+}
+.rh .rh-heading em { color: var(--rh-gold); }
+.rh .rh-paper .rh-heading em { color: var(--rh-pine); }
+.rh .rh-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .7rem 1.25rem;
+  border: 0;
+  border-radius: 7px;
+  background: var(--rh-gold);
+  color: var(--rh-ink);
+  font: bold 1rem/1.3 var(--rh-body);
+  cursor: pointer;
+  text-decoration: none;
+}
+.rh .rh-paper .rh-action { background: var(--rh-ink); color: var(--rh-paper); }
+.rh .rh-action:hover { text-decoration: underline; text-underline-offset: .2em; }
+.rh :focus-visible { outline: 3px solid var(--rh-focus); outline-offset: 4px; box-shadow: 0 0 0 4px var(--rh-ink); }
+.rh .rh-chapter { display: inline-block; position: relative; margin-top: .48em; }
+.rh .rh-chapter::before {
+  content: ''; position: absolute; width: 1.45em; aspect-ratio: 300/86;
+  left: 50%; top: -.44em; transform: translateX(-50%);
+  background: url(chapter.svg) center / contain no-repeat;
+}
+.rh .rh-portrait { position: relative; display: grid; justify-items: center; padding-top: 12%; }
+.rh .rh-portrait::before { content: ''; position: absolute; inset: 0; background: url(portrait.svg) top center / 100% auto no-repeat; }
+.rh .rh-portrait > :first-child {
+  position: relative; width: 73%; aspect-ratio: .8; object-fit: cover;
+  border-radius: 50% 50% 0 0 / 40% 40% 0 0; outline: 1px solid var(--rh-gold); outline-offset: 5px;
+}
+.rh .rh-monogram { display: block; width: 100%; aspect-ratio: 300/186; background: url(monogram.svg) center / contain no-repeat; }
+.rh .rh-monogram text { font: 78px var(--rh-display); fill: var(--rh-gold); }
+.rh .rh-tag {
+  display: inline-grid; place-items: center; box-sizing: border-box;
+  width: 6em; line-height: 1.25; padding: .2em .5em;
+  border-inline-start: 5px solid var(--rh-skill, var(--rh-pine));
+  color: var(--rh-ink); background: var(--rh-paper);
+  background: color-mix(in srgb, var(--rh-skill, var(--rh-pine)) 15%, var(--rh-paper));
+}
+.rh :is([data-skill="earth"], [data-skill="scholarly"]) { --rh-skill: var(--rh-scholar); }
+.rh [data-skill="weapon"] { --rh-skill: var(--rh-weapon); }
+.rh [data-skill="martial"] { --rh-skill: var(--rh-martial); }
+.rh [data-skill="stealth"] { --rh-skill: var(--rh-stealth); }
+.rh [data-skill="trade"] { --rh-skill: var(--rh-trade); }
+.rh [data-skill="species"] { --rh-skill: var(--rh-species); }
+.rh .rh-meter { display: block; width: 100%; height: 1rem; accent-color: var(--rh-pine); }

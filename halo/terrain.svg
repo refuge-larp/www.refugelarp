@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" preserveAspectRatio="none" fill="none" stroke="#8ab4a1" stroke-width="1">
+<defs>
+<path id="ridge" d="M0 194 Q90 221 152 285T360 361Q500 361 598 284T785 195Q878 177 974 226T1200 180Q1360 52 1440 33"/>
+<g id="layer">
+<use href="#ridge"/>
+<use href="#ridge" y="8"/>
+<use href="#ridge" y="16"/>
+<use href="#ridge" y="24"/>
+<use href="#ridge" y="32"/>
+</g>
+<g id="hills">
+<use href="#layer"/>
+<use href="#layer" y="40"/>
+<use href="#layer" y="80"/>
+<use href="#layer" y="120"/>
+<use href="#layer" y="160"/>
+<use href="#layer" y="200"/>
+<use href="#layer" y="240"/>
+<use href="#layer" y="280"/>
+<use href="#layer" y="320"/>
+<use href="#layer" y="360"/>
+</g>
+</defs>
+<use href="#hills" opacity=".16"/>
+<use href="#hills" transform="translate(1440 165) scale(-1 .78)" opacity=".11"/>
+</svg>

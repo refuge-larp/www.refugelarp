@@ -1,0 +1,55 @@
+name: Check and publish
+
+# Merging to main updates the GitHub Pages preview (a repository setting).
+# Publishing a release uploads that release to refugelarp.org.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install browser checks
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Check every page
+        run: |
+          python3 -m http.server 8799 --bind 127.0.0.1 > /tmp/site.log 2>&1 &
+          trap 'kill $!' EXIT
+          node test/check.cjs
+
+  dreamhost:
+    needs: check
+    if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    concurrency:
+      group: dreamhost
+      cancel-in-progress: false
+    environment:
+      name: dreamhost
+      url: https://refugelarp.org/
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish to refugelarp.org
+        env:
+          DEPLOY_KEY: ${{ secrets.DREAMHOST_SSH_KEY }}
+          PUBLISH_REF: HEAD
+          NO_BACKUP: '1'
+        run: |
+          test -n "$DEPLOY_KEY" || { echo "DREAMHOST_SSH_KEY is not set"; exit 1; }
+          eval "$(ssh-agent -s)" >/dev/null
+          trap 'ssh-agent -k >/dev/null' EXIT
+          ssh-add - <<<"$DEPLOY_KEY"
+          export RSYNC_RSH="ssh -o UserKnownHostsFile=$PWD/scripts/dreamhost_known_hosts -o StrictHostKeyChecking=yes"
+          scripts/publish-dreamhost.sh dh_w6fwuq@pdx1-shared-a1-17.dreamhost.com:refugelarp.org --go

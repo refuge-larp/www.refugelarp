@@ -1,0 +1,49 @@
+/* Accessibility additions for WCAG 2.2 AA. Load last on both sites. No color values are set here, so Standard keeps its own.
+   The emblems folder must sit beside this file. */
+
+/* Category emblems (1.4.1). Add <i class="rh-emblem" data-skill="weapon" aria-hidden="true"></i> and the category's name in visually hidden text. */
+.rh [data-skill=martial] { --rh-emblem: url(emblems/martial.png); }
+.rh [data-skill=weapon] { --rh-emblem: url(emblems/weapon.png); }
+.rh [data-skill=stealth] { --rh-emblem: url(emblems/stealth.png); }
+.rh [data-skill=scholarly] { --rh-emblem: url(emblems/scholarly.png); }
+.rh [data-skill=species] { --rh-emblem: url(emblems/species.png); }
+.rh [data-skill=trade] { --rh-emblem: url(emblems/trades.png); }
+
+/* Lists where only the colored edge shows the category get the emblem from the data-skill they already have. */
+.rh .rh-emblem,
+.rh .purchase-split .rh-cell[data-skill] > .cell-title::before,
+.rh .owned-skills > [data-skill]::before,
+.rh .purchase-unavailable .rh-reason[data-skill] > strong::before,
+.rh .purchase-lines .rh-reason[data-skill] > div > b::before {
+  content: ''; display: inline-block; flex: none; width: 28px; height: 28px; margin-right: 8px; vertical-align: middle;
+  background: currentColor; -webkit-mask: var(--rh-emblem) center / contain no-repeat; mask: var(--rh-emblem) center / contain no-repeat;
+}
+.rh .purchase-split .rh-cell[data-skill] > .cell-title { position: relative; padding-left: 36px; }
+.rh .purchase-split .rh-cell[data-skill] > .cell-title::before { position: absolute; left: 0; top: 50%; margin: -14px 0 0; }
+.rh .owned-skills > [data-skill] { position: relative; padding-left: 46px; }
+.rh .owned-skills > [data-skill]::before { position: absolute; left: 10px; top: 50%; margin: -14px 0 0; }
+
+/* A key names the six emblems once, above any list that is not grouped by category. */
+.rh .rh-emblem-key { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 16px; padding: 0; list-style: none; font-size: .95rem; }
+.rh .rh-emblem-key li { display: flex; align-items: center; }
+
+/* Keyboard focus stays clear of the review bar (2.4.11). */
+html:has(.rh-dock) { scroll-padding-bottom: 110px; }
+.rh .purchase-unavailable { scroll-padding-top: 64px; }
+
+/* On phones the column headings are hidden, but their sort links still take focus. Show them while they have it (2.4.7). */
+@media (max-width: 640px) {
+  html:has(.rh-dock) { scroll-padding-bottom: 150px; }
+  .rh .rh-table:not(.rh-table-compact) thead:has(a:focus-visible, button:focus-visible) { position: static; display: block; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .rh .rh-table:not(.rh-table-compact) thead:has(a:focus-visible, button:focus-visible) tr { display: flex; flex-wrap: wrap; gap: 14px 20px; padding: 8px; }
+  /* Tabs wrap when they do not fit, so the sheet does not scroll sideways (1.4.10). */
+  .rh.halo-app .rh-tabs { flex-wrap: wrap; }
+}
+
+/* The date in the next-event banner wraps when text spacing is increased (1.4.12). */
+.rh .band.next :is(strong, b) { white-space: normal; min-width: 0; overflow-wrap: anywhere; }
+
+/* Windows contrast themes replace backgrounds, which would hide the emblems. */
+@media (forced-colors: active) {
+  .rh .rh-emblem, .rh .rh-cell > .cell-title::before, .rh .owned-skills > ::before, .rh .rh-reason > strong::before, .rh .purchase-lines b::before { forced-color-adjust: none; background: CanvasText; }
+}

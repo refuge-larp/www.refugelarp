@@ -1,0 +1,178 @@
+/* Refuge Halo themes. Load after halo.css. Put data-theme on the html element:
+   red-green, blue-yellow or high-contrast. Without it, the page uses the standard colors in halo.css.
+   Theme tokens are scoped to screen so printed pages keep the Standard colors. */
+@media screen {
+[data-theme]:not([data-theme=standard]) .rh, .rh [data-theme]:not([data-theme=standard]) {
+  --rh-field: var(--rh-tile);
+  --rh-tile-skill: var(--rh-tile);
+  --rh-tile-filter: var(--rh-tile);
+  --rh-soft-slot: var(--rh-soft);
+  --rh-soft-slot-hover: var(--rh-soft-hover);
+  --rh-soft-add: var(--rh-soft);
+  --rh-soft-native: var(--rh-soft-hover);
+  --rh-soft-toggle: var(--rh-soft-hover);
+  --rh-soft-checked: var(--rh-soft-hover);
+  --rh-info-soft: var(--rh-success-soft);
+  --rh-error-soft: var(--rh-danger-soft);
+  --rh-error-text: var(--rh-danger-text);
+  --rh-warning-button: var(--rh-warning-soft);
+  --rh-warning-button-text: var(--rh-warning-text);
+  --rh-well-sort: var(--rh-well);
+  --rh-scroll-track: var(--rh-well);
+  --rh-muted-tab: var(--rh-muted);
+  --rh-muted-reason: var(--rh-muted);
+  --rh-muted-slot: var(--rh-muted);
+  --rh-muted-status: var(--rh-muted);
+  --rh-skill-name: var(--rh-ink);
+  --rh-skill-underline: var(--rh-edge-color);
+  --rh-edge-field: var(--rh-edge-color);
+  --rh-edge-search: var(--rh-edge-color);
+  --rh-edge-tab: var(--rh-edge-color);
+  --rh-switch-off: var(--rh-edge-color);
+  --rh-slot-new: var(--rh-edge-color);
+  --rh-ring-record: var(--rh-ring);
+  --rh-ring-choice: var(--rh-ring);
+  --rh-ink-nav: var(--rh-ink-raised);
+  --rh-ink-tip: var(--rh-ink-raised);
+  --rh-line-on-ink-soft: var(--rh-line-on-ink);
+  --rh-line-on-ink-nav: var(--rh-line-on-ink);
+  --rh-line-on-ink-strong: var(--rh-line-on-ink);
+  --rh-line-dock: var(--rh-line-on-ink);
+  --rh-scrim-photo: var(--rh-scrim);
+  --rh-text-danger: var(--rh-danger-text);
+  --rh-validity-bg: var(--rh-danger-soft);
+}
+[data-theme=red-green] .rh, .rh [data-theme=red-green] {
+  --rh-pine: #1c4e86;
+  --rh-link: #1c4e86;
+  --rh-tile-hover: #e4ebf0;
+  --rh-tile-selected: #dfeaf5;
+  --rh-soft: #dbe6f1;
+  --rh-soft-hover: #c3d6ea;
+  --rh-soft-text: #1c4e86;
+  --rh-danger: #8a3b00;
+  --rh-danger-soft: #fbdcc0;
+  --rh-danger-text: #652a00;
+  --rh-warning-soft: #fbf0b4;
+  --rh-warning-text: #544500;
+  --rh-success-soft: #dbe6f1;
+  --rh-on-skill-pale: #fff;
+  --rh-martial: #9a6e00;
+  --rh-weapon: #3069fa;
+  --rh-stealth: #815bb6;
+  --rh-scholar: #008575;
+  --rh-species: #5a5400;
+  --rh-trade: #760044;
+  --rh-martial-bright: #ffbe2d;
+  --rh-weapon-bright: #678bd1;
+  --rh-stealth-bright: #c7a9f1;
+  --rh-scholar-bright: #87d4a6;
+  --rh-species-bright: #faf3a0;
+  --rh-trade-bright: #d67d72;
+}
+[data-theme=blue-yellow] .rh, .rh [data-theme=blue-yellow] {
+  --rh-danger-soft: #ffd3cd;
+  --rh-danger-text: #70201c;
+  --rh-warning-soft: #e9e3d3;
+  --rh-warning-text: #4d4636;
+  --rh-on-skill-pale: #fff;
+  --rh-martial: #9a6e00;
+  --rh-weapon: #4270dd;
+  --rh-stealth: #8d269b;
+  --rh-scholar: #006b3f;
+  --rh-species: #494500;
+  --rh-trade: #b43836;
+  --rh-martial-bright: #f3c05e;
+  --rh-weapon-bright: #6189d8;
+  --rh-stealth-bright: #b395db;
+  --rh-species-bright: #fcf5a2;
+  --rh-trade-bright: #ff8374;
+}
+[data-theme=high-contrast] .rh, .rh [data-theme=high-contrast] {
+  --rh-ink: #000000;
+  --rh-paper: #ffffff;
+  --rh-pine: #003f35;
+  --rh-link: #003f35;
+  --rh-focus: #ff9f6b;
+  --rh-ring: #a83200;
+  --rh-rule: #000000aa;
+  --rh-muted: #2f3d39;
+  --rh-tile: #ffffff;
+  --rh-tile-edge: #26332f;
+  --rh-tile-hover: #dcebdd;
+  --rh-row-hover: #00000022;
+  --rh-tile-selected: #d0e6d4;
+  --rh-soft: #d3e6d6;
+  --rh-soft-hover: #b5d3bb;
+  --rh-soft-text: #003f35;
+  --rh-well: #ecece4;
+  --rh-well-button: #dcdcd0;
+  --rh-well-button-hover: #c6c6b8;
+  --rh-disabled: #e4e4dc;
+  --rh-disabled-text: #3f4a46;
+  --rh-line: #6b7a73;
+  --rh-line-strong: #3d4b46;
+  --rh-edge-color: #26332f;
+  --rh-danger: #7d0f10;
+  --rh-danger-soft: #ffdcd6;
+  --rh-danger-text: #5c0b0b;
+  --rh-warning-soft: #fff0b8;
+  --rh-warning-text: #3d2c00;
+  --rh-success-soft: #d3e6d6;
+  --rh-ink-raised: #17302c;
+  --rh-line-on-ink: #ffffff99;
+  --rh-track-on-ink: #ffffff40;
+  --rh-muted-on-ink: #e4efeb;
+  --rh-scrim: #000000d9;
+  --rh-on-skill-pale: #fff;
+  --rh-martial: #9a6e00;
+  --rh-weapon: #29449e;
+  --rh-stealth: #815ac1;
+  --rh-scholar: #00866b;
+  --rh-species: #5e5900;
+  --rh-trade: #75000e;
+  --rh-martial-bright: #f8c460;
+  --rh-weapon-bright: #90b6ff;
+  --rh-stealth-bright: #a689cd;
+  --rh-scholar-bright: #8ee8b3;
+  --rh-species-bright: #fff583;
+}
+/* High contrast also draws a line around tiles, which share the sheet's white. */
+[data-theme=high-contrast] .rh :is(.rh-cell, .path p, .more-skills a, .schools a, .spell-levels dd > *, .cells a, .months a, .pack label, .body .pair > div, .body .choices > div, .principles .choices > div, .looks button):not(:focus-visible) { box-shadow: inset 0 0 0 1px var(--rh-tile-edge); }
+
+/* The national site's starting builds use the ink colors on paper. In these themes they use the paper colors, which show up better. */
+[data-theme]:not([data-theme=standard]) .rh .xp i:not(.left) { background: var(--rh-skill); }
+
+/* These grays come from the older stylesheet. The first is 4.2:1 on paper. The second, on drag handles, is 3.0:1. */
+[data-theme]:not([data-theme=standard]) .rh :is(.text-secondary, .text-body-tertiary) { color: var(--rh-muted) !important; }
+
+/* Hovered spell-slot labels need a darker text token on the hovered soft fill. */
+[data-theme]:not([data-theme=standard]) .rh .spell-slots:hover .slot-levels small { color: var(--rh-ink); }
+}
+
+/* Theme tokens above are screen-only, so this keeps the Standard color in print. */
+.rh .text-danger { color: var(--rh-text-danger) !important; }
+
+/* Theme picker. Each choice carries its own data-theme, so its sample shows that theme. */
+.rh .rh-themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 8px; margin: 0; padding: 0; border: 0; }
+.rh .rh-themes legend { margin: 0 0 10px; padding: 0; font: 600 1rem/1.4 var(--rh-body); letter-spacing: 0; }
+.rh .rh-theme { display: grid; grid-template-columns: 20px 1fr 96px; align-items: center; gap: 12px; min-height: 60px; padding: 10px 14px; border-radius: 6px; background: var(--rh-tile); color: var(--rh-ink); font-weight: 600; cursor: pointer; }
+.rh .rh-theme input { width: 20px; height: 20px; margin: 0; accent-color: var(--rh-pine); }
+.rh .rh-theme:has(:checked) { box-shadow: inset 0 0 0 2px var(--rh-pine); }
+.rh .rh-theme-sample { height: 38px; border: 1px solid var(--rh-edge-color); border-radius: 5px; background: linear-gradient(90deg, var(--rh-ink) 24px, var(--rh-martial) 24px 36px, var(--rh-weapon) 36px 48px, var(--rh-stealth) 48px 60px, var(--rh-scholar) 60px 72px, var(--rh-species) 72px 84px, var(--rh-trade) 84px); }
+
+/* Theme picker menu in the top bar. */
+.rh .rh-theme-menu { position: relative; flex: none; }
+.rh .rh-theme-menu > summary { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem .7rem; border-radius: 6px; color: var(--rh-paper); font: 600 .95rem/1.3 var(--rh-body); list-style: none; cursor: pointer; }
+.rh .rh-theme-menu > summary::-webkit-details-marker { display: none; }
+.rh .rh-theme-menu:not([open]) > .rh-themes { display: none; }
+.rh .rh-theme-menu > summary::after { content: ''; display: inline-block; width: .5rem; height: .5rem; margin-left: .5rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.rh .rh-theme-menu[open] > summary::after { transform: translateY(.1rem) rotate(225deg); }
+.rh .rh-theme-menu > summary:hover { color: var(--rh-gold); }
+.rh .rh-theme-menu > .rh-themes { position: absolute; z-index: 1040; top: calc(100% + 6px); right: 0; width: min(calc(100vw - 16px), 420px); min-width: 0; max-height: min(80vh, 520px); margin: 0; padding: 14px; overflow-y: auto; border: 1px solid var(--rh-edge-color); border-radius: 10px; background: var(--rh-paper); color: var(--rh-ink); box-shadow: 0 18px 42px var(--rh-scrim); }
+.rh .rh-theme-menu > .rh-themes legend { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.rh .rh-theme-menu .rh-theme:focus-within { outline: 3px solid var(--rh-focus); outline-offset: 2px; }
+@media (max-width: 800px) {
+  .rh .rh-theme-menu { position: static; }
+  .rh .rh-theme-menu > .rh-themes { left: 50%; right: auto; width: min(calc(100vw - 16px), 420px); transform: translateX(-50%); }
+}
