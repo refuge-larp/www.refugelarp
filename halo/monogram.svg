@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 186" stroke="#ffdc87" stroke-width="1.2" fill="none">
+<g opacity=".72">
+  <path transform="rotate(-90 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(-85 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-80 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(-75 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-70 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(-65 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-60 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(-55 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-50 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(-45 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-40 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(-35 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-30 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(-25 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-20 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(-15 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(-10 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(-5 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(5 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(10 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(15 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(20 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(25 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(30 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(35 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(40 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(45 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(50 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(55 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(60 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(65 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(70 150 150)" d="M150 40v-9"/>
+  <path transform="rotate(75 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(80 150 150)" d="M150 40v-23"/>
+  <path transform="rotate(85 150 150)" d="M150 40v-15"/>
+  <path transform="rotate(90 150 150)" d="M150 40v-9"/>
+</g>
+<path fill="#ffdc87" stroke="none" d="M150 4Q152 23 162 25Q152 27 150 46Q148 27 138 25Q148 23 150 4Z"/>
+<path d="M48 184V150a102 102 0 0 1 204 0V184Z"/>
+</svg>
